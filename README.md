@@ -289,7 +289,7 @@ This installs all required packages, sets up Python and Node.js environments.
 
 Once started, open http://localhost:8080 in your browser.
 
-#### 4. Stop the Application
+#### 4. Stop the Application 
 
 To stop the application gracefully:
 
