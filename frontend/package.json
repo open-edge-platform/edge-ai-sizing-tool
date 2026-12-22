@@ -61,7 +61,6 @@
     "date-fns": "^4.1.0",
     "embla-carousel-react": "^8.6.0",
     "esbuild": "^0.28.1",
-    "exceljs": "^4.4.0",
     "graphql": "^16.11.0",
     "html2canvas-pro": "^1.5.11",
     "input-otp": "^1.4.2",
